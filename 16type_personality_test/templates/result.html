@@ -1,0 +1,7 @@
+<!doctype html><html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>診断結果 | 16 TYPE</title><link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}"></head>
+<body><main class="wrap result-wrap"><header><div class="eyebrow">YOUR PERSONALITY PROFILE</div><h1>16 <span>TYPE</span></h1><p class="sub">RESULT</p></header>
+<section class="result-card panel"><p class="tag">YOUR TYPE</p><div class="type">{{ result_type }}</div><h2>{{ name }}</h2><p class="summary">{{ summary }}</p><div class="line"></div><p class="detail">{{ detail }}</p>
+<div class="scores"><div><b>{{ scores.get('E',0) }}</b><small>E</small><b>{{ scores.get('I',0) }}</b><small>I</small></div><div><b>{{ scores.get('S',0) }}</b><small>S</small><b>{{ scores.get('N',0) }}</b><small>N</small></div><div><b>{{ scores.get('T',0) }}</b><small>T</small><b>{{ scores.get('F',0) }}</b><small>F</small></div><div><b>{{ scores.get('J',0) }}</b><small>J</small><b>{{ scores.get('P',0) }}</b><small>P</small></div></div>
+<a class="submit link" href="{{ url_for('index') }}">もう一度診断する <span>↗</span></a></section>
+<footer>16 TYPE <span>UNOFFICIAL PERSONALITY CHECK</span><p>結果は回答時点の傾向を簡易的に表したものです。人の性格を決めつけるものではありません。</p></footer></main></body></html>
